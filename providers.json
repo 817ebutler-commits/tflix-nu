@@ -1,0 +1,9 @@
+[
+  {
+    "id": "vidlink",
+    "name": "VidLink",
+    "type": "embed",
+    "movieUrl": "https://vidlink.pro/movie/{id}",
+    "tvUrl": "https://vidlink.pro/tv/{id}/{season}/{episode}"
+  }
+]
