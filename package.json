@@ -16,5 +16,5 @@
     "MediaTrackNext",
     "MediaTrackPrevious"
   ],
-  "serviceFile": "service/hlsRelay.js"
+  "serviceFile": "service/hlsRelay%202.js"
 }
