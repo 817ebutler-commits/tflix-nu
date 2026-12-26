@@ -1,0 +1,23 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer"><title>TFlix NU</title>
+<style>body{background:#09090b;color:white;font:24px sans-serif}#boot{position:fixed;top:12%;left:9%;right:9%;padding:32px;background:#18181b;border-left:5px solid #e50914;z-index:2147483646;overflow-wrap:break-word}</style>
+<link rel="stylesheet" href="app.css"></head><body>
+<div id="boot">TFlix NU · Starting…</div><div id="app"></div>
+<script>
+(function(){
+var banner=document.getElementById('boot'),failed=false;
+window.bootFail=function(err){
+ failed=true;banner.style.display='block';
+ banner.textContent='TFlix NU · Startup error — '+String(err&&err.message||err||'Unknown error').replace(/https?:[^ ]+/g,'[URL]').slice(0,180);
+};
+window.addEventListener('error',function(e){if(e.message&&banner.style.display!=='none')window.bootFail(e.message+' (line '+e.lineno+')')});
+window.addEventListener('DOMContentLoaded',function(){
+ var n=0,t=setInterval(function(){
+ if(failed||document.querySelector('.modal-container,.main-content .focusable,.main-content h1,.main-content h2')||n>75){
+ clearInterval(t);if(!failed){if(document.querySelector('.focusable'))banner.style.display='none';else window.bootFail('No interface loaded after 15 seconds.');}
+ }n++;
+ },200);
+});
+})();
+</script>
+<script src="app.js" onerror="bootFail('Could not load app.js. Check the Module folder and connection.')"></script></body></html>

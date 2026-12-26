@@ -1,0 +1,20 @@
+{
+  "name": "tflix-nu-local",
+  "appName": "TFlix NU",
+  "version": "2.0.5",
+  "description": "TFlix for Tizen 4 • independent compatibility build",
+  "packageType": "app",
+  "appPath": "dist/index.html",
+  "main": "dist/index.html",
+  "keys": [
+    "MediaPlayPause",
+    "MediaPlay",
+    "MediaPause",
+    "MediaStop",
+    "MediaFastForward",
+    "MediaRewind",
+    "MediaTrackNext",
+    "MediaTrackPrevious"
+  ],
+  "serviceFile": "service/hlsRelay.js"
+}
